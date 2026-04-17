@@ -52,3 +52,23 @@ public abstract class StaffMember {
      * staff object directly. Only specific roles (like Lecturer) should be instantiated.
      */
 }
+// Add variable at the top
+    private static int staffCount = 0;
+
+    // Inside the constructor, add:
+    // staffCount++;
+
+    // Add these methods:
+    public static void showSystemName() {
+        System.out.println("Campus Staff Payment System");
+    }
+
+    public static int getStaffCount() {
+        return staffCount;
+    }
+    
+    /*
+     * Why staffCount is static:
+     * Static variables belong to the class rather than a specific object. This allows 
+     * all staff objects to share the same variable to maintain an accurate total tally.
+     */
