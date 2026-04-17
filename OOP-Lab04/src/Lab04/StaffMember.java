@@ -67,11 +67,7 @@ public abstract class StaffMember {
         return staffCount;
     }
     
-    /*
-     * Why staffCount is static:
-     * Static variables belong to the class rather than a specific object. This allows 
-     * all staff objects to share the same variable to maintain an accurate total tally.
-     */
+   
 public void changeDepartment(String newDepartment) {
         if (newDepartment != null && !newDepartment.trim().isEmpty()) {
             this.department = newDepartment;
@@ -82,8 +78,15 @@ public void changeDepartment(String newDepartment) {
         System.out.println("Notice: Please submit timesheets by the 25th of the month.");
     }
     
-    /*
-     * Why changeDepartment(...) is useful for controlled updates:
-     * It prevents direct external modification of variables, allowing the class to 
-     * validate the input (like checking if it's empty) before applying the change.
-     */
+    
+public void changeDepartment(String newDepartment) {
+        if (newDepartment != null && !newDepartment.trim().isEmpty()) {
+            this.department = newDepartment;
+        }
+    }
+
+    public final void showCommonNotice() {
+        System.out.println("Notice: Please submit timesheets by the 25th of the month.");
+    }
+    
+    
